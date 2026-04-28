@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "785253323334",
+    "project_id": "chuo-ecoact",
+    "storage_bucket": "chuo-ecoact.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785253323334:android:33697ef4bf923f84973047",
+        "android_client_info": {
+          "package_name": "jp.lg.chuo.ecoact"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "785253323334-apht0bl18gr82okkm5u4dq19pe5g97pk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0cgWGa7JJHQu-uq-7dxKEjBwTTkgVFOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "785253323334-apht0bl18gr82okkm5u4dq19pe5g97pk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "785253323334-i13m78r9ag1p3inji7rq8bg860pjs6o4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "jp.lg.chuo.ecoact",
+                "app_store_id": "6445966879"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

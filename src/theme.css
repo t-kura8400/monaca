@@ -1,0 +1,405 @@
+/* This can be modified to make your own base theme */
+body{
+font-size:110%;
+}
+
+.toolbarAndroid{
+}
+
+.toolbariOS{
+    margin-top:20px;
+}
+
+.input-text {
+    width: 95%;
+    margin: 8px 0;
+    padding: 7px 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    font-size: 24px;
+}
+
+.input-text:focus  {
+	border-color: #0d91b9;
+}
+
+.img_flex {
+    float: right;
+	margin: 15px;
+	width: 40%;
+}
+
+section {
+    margin: 5px 10px;
+}
+.plane-text {
+  margin: 10px 10px ;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+.btn_style {
+    margin: 6px 0;
+    background-color: #58a17d;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+.btn_style:disabled{
+    opacity: 0.6;
+}
+
+.btn_style_outline_danger {
+    margin: 6px 0;
+    background-color: #ffffff;
+    border: 1px #ff3b5c solid;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+.btn_style:disabled{
+    opacity: 0.6;
+}
+
+/* 点滅 */
+@keyframes blinking {
+  20%,40%,60%,80%,100% {
+    opacity: 1;
+  }
+  0% {
+    opacity: 0;
+  }
+}
+
+/* 要素にアニメーションを適用 */
+.blink {
+	animation: blinking 1.8s ease-in-out infinite alternate;
+}
+
+.text-white {
+    color:#fff;
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+.alert-text {
+    color: #ff0000;
+    padding: 4px 0;
+}
+
+.alert-text-dark {
+    color: #6931AD;
+    padding: 4px 0;
+}
+
+.btn_select {
+    background-color:#dbece5;
+    padding:6px 20px;
+    font-weight:bold;
+    border: 1px solid #4ba27e;
+    border-radius: 25px;
+}
+
+button.btn-eco-color {
+    color: #fff;
+    margin: 6px 0;
+    background-color: #58a17d;
+    font-size: 18px;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border-color: #eceff1;
+}
+
+button.btn-eco-color:disabled {
+    background-color: #cef5e1;
+}
+
+div.indent {
+  text-indent: 1em;
+  margin-bottom: 0;
+  line-height: 120%;
+}
+
+div.indent-2nd {
+  padding-left: 1em;
+  text-indent: -1em;
+  margin-bottom: 0;
+}
+
+div.indent-3rd {
+  padding-left: 2em;
+  text-indent: -1.5em;
+  margin-bottom: 0;
+}
+
+div.indent-4th {
+  padding-left: 2em;
+  text-indent: -1em;
+  margin-bottom: 0;
+}
+
+div.indent-5th {
+  padding-left: 3em;
+  text-indent: -1em;
+  margin-bottom: 0;
+}
+
+div.indent-6th {
+  padding-left: 3em;
+  text-indent: -2.0em;
+  margin-bottom: 0;
+  padding-top: 7px;
+}
+
+div.indent-7th {
+  padding-left: 4.0em;
+  text-indent: -2.5em;
+  margin-bottom: 0;
+}
+
+.mt-1 {
+    margin-top: 5px;
+}
+
+.mt-2 {
+    margin-top: 10px;
+}
+
+.mt-3 {
+    margin-top: 15px;
+}
+
+.mt-4 {
+    margin-top: 20px;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.mb-1 {
+    margin-bottom: 5px;
+}
+
+.mb-2 {
+    margin-bottom: 10px;
+}
+
+.mb-3 {
+    margin-bottom: 15px;
+}
+
+.mb-4 {
+    margin-bottom: 20px;
+}
+
+.ms-1 {
+    margin-right: 5px;
+}
+.ms-2 {
+    margin-right: 10px;
+}
+.ms-3 {
+    margin-right: 15px;
+}
+.ms-4 {
+    margin-right: 20px;
+}
+
+div.page-title {
+    text-align: center;
+    background-color: #58a17d;
+    padding: 8px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: bold;
+    width: 80%;
+    margin: 10px auto;
+}
+
+div.page-sub-title {
+    text-align: center;
+    background-color: #58a17d;
+    padding: 4px;
+    border-radius: 15px;
+    color: #fff;
+    font-weight: bold;
+    width: 80%;
+    margin: 7px auto;
+}
+
+div.border {
+    border: solid 1px #66b091;
+    padding: 10px;
+    margin: 5px auto;
+    text-align: center;
+}
+
+.text-center {
+    text-align:center;
+}
+
+.text-start{
+    text-align:left;
+}
+.text-end {
+    text-align:right;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.text-primary {
+    color: #70af90;
+}
+
+.text-danger {
+    color:#dc4848;
+}
+
+.activity_atten_text{
+    padding-left:2.0em;
+    text-indent:-2.0em;
+}
+
+.toast--toastGreen {
+    background-color: #58a17d;
+}
+
+.font100p {
+    font-size: 100%;
+    padding: 5px 0;
+}
+
+.font120p {
+    font-size: 120%;
+    padding: 5px 0;
+}
+
+.font140p {
+    font-size: 140%;
+    padding: 5px 0;
+}
+
+.myPageStatus {
+    font-size:150%;
+    font-weight: bold;
+}
+
+.noticeNum{
+    vertical-align: super;
+    font-size: 14px;
+}
+
+.indent {
+  text-indent: 1em;
+  margin-bottom: 0;
+}
+
+.nowrap {
+    white-space: nowrap
+}
+
+.sp {
+    display: none;
+}
+@media screen and (max-width: 568px){
+    .sp {
+        display: block;
+    }
+}
+
+
+
+:root {
+  /* variables for iOS components */
+  --background-color: #ffffff;
+  --text-color: #1f1f21;
+  --sub-text-color: #999;
+  --highlight-color: #70af90;
+  --second-highlight-color: #25a6d9;
+  --border-color: #ccc;
+  --button-background-color: var(--highlight-color);
+  --button-cta-background-color: var(--second-highlight-color);
+  --toolbar-background-color: #fafafa;
+  --toolbar-button-color: var(--highlight-color);
+  --toolbar-text-color: #1f1f21;
+  --toolbar-border-color: #b2b2b2;
+  --button-bar-color: var(--highlight-color);
+  --button-bar-active-text-color: #fff;
+  --segment-color: var(--highlight-color);
+  --segment-active-text-color: #fff;
+  --list-background-color: #fff;
+  --list-header-background-color: #eee;
+  --list-tap-active-background-color: #d9d9d9;
+  --progress-bar-color: var(--highlight-color);
+  --progress-bar-secondary-color: #65adff;
+  --progress-bar-background-color: transparent;
+  --progress-circle-primary-color: var(--highlight-color);
+  --progress-circle-secondary-color: #65adff;
+  --progress-circle-background-color: transparent;
+  --tabbar-background-color: #fafafa;
+  --tabbar-text-color: #999;
+  --tabbar-highlight-text-color: var(--highlight-color);
+  --tabbar-border-color: #ccc;
+  --switch-highlight-color: #44db5e;
+  --modal-background-color: rgba(0, 0, 0, 0.7);
+  --modal-text-color: #fff;
+  --alert-dialog-background-color: #f4f4f4;
+  --alert-dialog-text-color: #1f1f21;
+  --alert-dialog-button-color: var(--highlight-color);
+  --alert-dialog-separator-color: #ddd;
+  --dialog-background-color: #f4f4f4;
+  --popover-background-color: white;
+  --popover-text-color: #1f1f21;
+  --notification-background-color: #fe3824;
+  --fab-text-color: #ffffff;
+  --fab-background-color: var(--highlight-color);
+  --fab-active-background-color: rgba(0, 118, 255, 0.7);
+
+  /* variables for Material Design components */
+  --material-background-color: #eceff1;
+  --material-notification-background-color: #e91e63;
+  --material-switch-active-thumb-color: #37474f;
+  --material-switch-inactive-thumb-color: #f1f1f1;
+  --material-switch-active-background-color: rgba(55, 71, 79, .5);
+  --material-switch-inactive-background-color: #b0afaf;
+  --material-range-track-color: #bdbdbd;
+  --material-range-thumb-color: #31313a;
+  --material-toolbar-background-color: #ffffff;
+  --material-toolbar-text-color: #31313a;
+  --material-toolbar-button-color: #1e88e5;
+  --material-button-background-color: #2979ff;
+  --material-button-text-color: #ffffff;
+  --material-checkbox-active-color: #37474f;
+  --material-checkbox-inactive-color: #717171;
+  --material-checkbox-checkmark-color: #ffffff;
+  --material-radio-button-active-color: #37474f;
+  --material-radio-button-inactive-color: #717171;
+  --material-text-input-text-color: #212121;
+  --material-text-input-active-color: #1E88E5;
+  --material-text-input-inactive-color: #afafaf;
+  --material-dialog-background-color: #ffffff;
+  --material-alert-dialog-background-color: #ffffff;
+  --material-alert-dialog-title-color: #31313a;
+  --material-alert-dialog-content-color: rgba(49, 49, 58, 0.85);
+  --material-alert-dialog-button-color: #37474f;
+  --material-progress-bar-primary-color: #37474f;
+  --material-progress-bar-secondary-color: #548ba7;
+  --material-progress-bar-background-color: transparent;
+  --material-progress-circle-primary-color: #37474f;
+  --material-progress-circle-secondary-color: #548ba7;
+  --material-progress-circle-background-color: transparent;
+  --material-tabbar-background-color: #ffffff;
+  --material-tabbar-text-color: #31313a;
+  --material-tabbar-highlight-text-color: #31313a;
+  --material-tabbar-highlight-color: rgba(49, 49, 58, 0.1);
+  --material-fab-text-color: #31313a;
+  --material-fab-background-color: #ffffff;
+  --material-fab-active-background-color: rgba(255, 255, 255, 0.75);
+  --material-toast-button-text-color: #bbdefb;
+}
